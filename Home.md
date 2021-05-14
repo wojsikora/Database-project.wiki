@@ -8,9 +8,9 @@
 ```
 [INFO]     [creator]     Saving docker.io/library/app:0.0.1-SNAPSHOT...
 [INFO]     [creator]     *** Images (dbda7aec9387):
-[INFO]     [creator]           docker.io/library/**app:0.0.1-SNAPSHOT**
+[INFO]     [creator]           docker.io/library/app:0.0.1-SNAPSHOT
 [INFO] 
-[INFO] Successfully built image 'docker.io/library/app:0.0.1-SNAPSHOT'
+[INFO] Successfully built image 'docker.io/library/app:0.0.1-SNAPSHOT'                    <----------- podkreślam !!!
 [INFO] 
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
