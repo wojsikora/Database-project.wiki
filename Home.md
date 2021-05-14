@@ -1,6 +1,6 @@
 1. Tworzenie obrazu docker do odpalania lokalnego: 
 
-./mvmw spring-boot:build-image
+```./mvmw spring-boot:build-image```
 
 2. Czekanie.
 3. Pojawi się komunikat:
